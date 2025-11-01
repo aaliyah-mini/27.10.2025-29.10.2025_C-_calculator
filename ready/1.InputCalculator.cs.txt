@@ -1,0 +1,39 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace homework_271025
+{
+    public class InputCalculator
+    {
+        public void DisplayMenu()
+        {
+            Console.WriteLine("--- МЕНЮ КАЛЬКУЛЯТОРА ---");
+            Console.WriteLine("#1.Сумма (+)\n#2.Разница (-)\n#3.Умножение (*)\n#4.Деление (/)\n#5.Возведение числа в степень (^)\n#6.Выход($)");
+        }
+        public int GetFirstNumber()
+        {
+            Console.WriteLine("Введите 1-ое число:");
+            return Convert.ToInt32(Console.ReadLine());
+        }
+        public int GetSecondNumber()
+        {
+            Console.WriteLine("Введите 2-ое число:");
+            return Convert.ToInt32(Console.ReadLine());
+        }
+
+        public char GetSignOperation()
+        {
+            Console.WriteLine("Введите СИМВОЛ операции (согласно МЕНЮ):");
+            return Convert.ToChar(Console.ReadLine());
+        }
+
+        public int GetNumberOperation()
+        {
+            Console.WriteLine("Введите ЦИФРУ операции (согласно МЕНЮ):");
+            return Convert.ToInt16(Console.ReadLine());
+        }
+    }
+}

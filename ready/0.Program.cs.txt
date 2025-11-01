@@ -1,0 +1,104 @@
+
+
+// Калькулятор
+
+using homework_271025;
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.WriteLine("--- Добро пожаловать в проект Калькулятор, написанный на языке Шарп ---");
+
+        int a;
+        int b;
+        char oper1;  
+        
+        // или
+        int oper2;
+
+        bool quitCalc = false;
+
+
+        InputCalculator inputPr = new InputCalculator();
+
+        SumFunction sumPr = new SumFunction();
+        DifferenceFunction difPr = new DifferenceFunction();
+        MyltiplyFunction myltPr = new MyltiplyFunction();
+        DivisionFunction divPr = new DivisionFunction();
+        StepenFunction stepPr = new StepenFunction();
+
+
+        while (quitCalc != true)
+        {
+            inputPr.DisplayMenu();
+            a = inputPr.GetFirstNumber();
+            b = inputPr.GetSecondNumber();
+
+            oper1 = inputPr.GetSignOperation();      
+            // или
+            oper2 = inputPr.GetNumberOperation();
+
+
+            switch (oper1)
+            {
+                case '+':
+                    Console.WriteLine(SumFunction.Summa(a, b));
+                    break;
+                case '-':
+                    Console.WriteLine(DifferenceFunction.Diff(a, b));
+                    break;
+                case '*':
+                    Console.WriteLine(MyltiplyFunction.Myltip(a, b));
+                    break;
+                case '/':
+                    Console.WriteLine(DivisionFunction.Divis(a, b));
+                    break;
+                case '^':
+                    Console.WriteLine(StepenFunction.Stepen(a, b));
+                    break;
+                case '$':
+                    Console.WriteLine("Вы выбрали ВЫХОД из калькулятора!");
+                    quitCalc = true;
+                    break;
+
+                default:
+                    Console.WriteLine("Ошибка! Вы ввели неверный СИМВОЛ операции!");
+                    break;
+            }
+
+
+            switch (oper2)
+            {
+                case 1:
+                    Console.WriteLine(SumFunction.Summa(a, b));
+                    break;
+                case 2:
+                    Console.WriteLine(DifferenceFunction.Diff(a, b));
+                    break;
+                case 3:
+                    Console.WriteLine(MyltiplyFunction.Myltip(a, b));
+                    break;
+                case 4:
+                    Console.WriteLine(DivisionFunction.Divis(a, b));
+                    break;
+                case 5:
+                    Console.WriteLine(StepenFunction.Stepen(a, b));
+                    break;
+                case 6:
+                    Console.WriteLine("Вы выбрали ВЫХОД из калькулятора!");
+                    quitCalc = true;
+                    break;
+
+                default:
+                    Console.WriteLine("Ошибка! Вы ввели неверный НОМЕР операции!");
+                    break;
+            }
+
+        }
+
+
+
+    }
+}

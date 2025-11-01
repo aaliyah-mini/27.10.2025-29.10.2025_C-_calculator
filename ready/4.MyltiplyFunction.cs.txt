@@ -1,0 +1,18 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace homework_271025
+{
+    internal class MyltiplyFunction
+    {
+        public static int Myltip(int a, int b)
+        {
+            int mylt = 0;
+            mylt = a * b;
+            return mylt;
+        }
+    }
+}

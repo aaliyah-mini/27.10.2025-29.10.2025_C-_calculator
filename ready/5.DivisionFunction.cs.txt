@@ -1,0 +1,35 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace homework_271025
+{
+    internal class DivisionFunction
+    {
+        public static double Divis(int a, int b)
+        {
+            double div;
+
+            if (b == 0)
+            {
+                Console.WriteLine("Ошибка! На ноль делить нельзя!");
+                return 0;
+            }
+
+            if (a >= b)
+            {
+                div = (Convert.ToDouble(a) / Convert.ToDouble(b));
+                return div;
+            }
+            else
+            {
+                Console.WriteLine("Деление этих чисел приведет к 0!");
+                div = (Convert.ToDouble(a) / Convert.ToDouble(b));
+                return div;
+            }
+
+        }
+    }
+}

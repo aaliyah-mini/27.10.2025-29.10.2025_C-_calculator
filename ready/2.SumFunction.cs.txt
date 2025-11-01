@@ -1,0 +1,18 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace homework_271025
+{
+    public class SumFunction
+    {
+        public static int Summa(int a, int b)
+        {
+            int sum = 0;
+            sum = a + b;
+            return sum;
+        }
+    }
+}
